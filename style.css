@@ -1,0 +1,172 @@
+/* Base reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    background: hsl(229, 57%, 11%) url("images/bg-desktop.png") no-repeat bottom;
+    background-size: cover;
+    color: hsl(243, 100%, 93%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  /* Layout */
+  .container {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    max-width: 900px;
+    width: 90%;
+  }
+  
+  /* Card styles */
+  .card {
+    background: hsl(228, 56%, 26%);
+    border-radius: 0.8rem;
+    padding: 2rem;
+  }
+  
+  .storage-card {
+    flex: 1;
+    max-width: 250px;
+    border-top-right-radius: 6rem;
+  }
+  
+  .logo {
+    margin-bottom: 2rem;
+  }
+  
+  .icons {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .icon {
+    background: hsl(229, 57%, 11%);
+    padding: 0.8rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .icon img {
+    width: 20px;
+  }
+  
+  /* Progress card */
+  .progress-card {
+    flex: 2;
+    position: relative;
+  }
+  
+  .progress-card p {
+    margin-bottom: 1rem;
+  }
+  
+  .progress-bar {
+    background: hsl(229, 57%, 20%);
+    border-radius: 1rem;
+    height: 20px;
+    overflow: hidden;
+  }
+  
+  .progress-fill {
+    background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+    height: 100%;
+    width: 81.5%; /* (815 / 1000) * 100 */
+    border-radius: 1rem;
+    position: relative;
+  }
+  
+  .progress-circle {
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    right: 5px;
+    top: 4px;
+  }
+  
+  .range {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    font-weight: 700;
+  }
+  
+  /* Storage left bubble */
+  .storage-left {
+    background: white;
+    color: hsl(229, 57%, 11%);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    position: absolute;
+    top: -40px;
+    right: 2rem;
+    font-weight: 700;
+  }
+  
+  .storage-left h2 {
+    font-size: 1.5rem;
+  }
+  
+  .storage-left span {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: hsl(229, 7%, 55%);
+  }
+  
+  /* Small triangle below bubble */
+  .storage-left::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    right: 20px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: white transparent transparent transparent;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    body {
+      background: hsl(229, 57%, 11%) url("images/bg-mobile.png") no-repeat top;
+      background-size: cover;
+    }
+  
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .storage-card {
+      max-width: 100%;
+      border-top-right-radius: 3rem;
+    }
+  
+    .progress-card {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .storage-left {
+      top: auto;
+      bottom: -50px;
+      right: 50%;
+      transform: translateX(50%);
+    }
+  
+    .storage-left::after {
+      display: none;
+    }
+  }
+  

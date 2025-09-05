@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fylo Data Storage Component</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <!-- Left card: logo + icons -->
+    <section class="card storage-card">
+      <img src="images/logo.svg" alt="Fylo logo" class="logo">
+
+      <div class="icons">
+        <div class="icon"><img src="images/icon-document.svg" alt="Document"></div>
+        <div class="icon"><img src="images/icon-folder.svg" alt="Folder"></div>
+        <div class="icon"><img src="images/icon-upload.svg" alt="Upload"></div>
+      </div>
+    </section>
+
+    <!-- Right card: progress bar + storage info -->
+    <section class="card progress-card">
+      <p>You’ve used <strong>815 GB</strong> of your storage</p>
+
+      <div class="progress-bar">
+        <div class="progress-fill">
+          <div class="progress-circle"></div>
+        </div>
+      </div>
+
+      <div class="range">
+        <span>0 GB</span>
+        <span>1000 GB</span>
+      </div>
+
+      <!-- Bubble showing remaining storage -->
+      <div class="storage-left">
+        <h2>185 <span>GB Left</span></h2>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
